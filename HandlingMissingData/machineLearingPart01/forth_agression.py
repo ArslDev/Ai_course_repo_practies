@@ -7,7 +7,7 @@ df = pd.DataFrame({
 
 })
 X =df[['hours']]
-Y = df['marks5']
+Y = df['marks']
 
 
 model = LinearRegression()
